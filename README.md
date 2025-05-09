@@ -1,0 +1,22 @@
+# GloBERTise: a bespoke encoder LLM for the Dutch East India Company (VOC) Archives
+
+## Usage
+This is a Transformer-based encoder Language Model pre-trained on the masked language modelling objective. It is a RoBERTa architecture. 
+The model was pre-trained from scratch on Early Modern Dutch from the Dutch East India Company Archives, digitized with a Handwritten Text Recognition Module. There was no other data involved in pre-training.
+The model can be used to further develop NLP technology to be used in software that supports research into the archive. In other words, the model can be fine-tuned for any NLP task, but it is built to be fine-tuned on tasks in the domain of Early Modern VOC Dutch.
+
+## Data
+The data used for pre-training is publicly available on [Dataverse](https://datasets.iisg.amsterdam/dataset.xhtml?persistentId=hdl:10622/LVXSBW).
+It comprises a little over 6GB in text data after pre-processing.
+
+## Development
+Four models were pre-trained. See my [presentation](https://docs.google.com/presentation/d/1gkg5hChWAMXA6mxfgFkkvIieWdj_17yKitwBkBNcJBo/edit?usp=sharing) comparing different models
+
+
+## Acknowledgements
+The models were pre-trained on the Snellius HPC cluster, funded by Surf and developed within the GLOBALISE project, funded by NWO under project number 175.2019.003
+
+## More info
+
+- [Models on Huggingface](https://huggingface.co/globalise) 
+- [Presentation](https://docs.google.com/presentation/d/1gkg5hChWAMXA6mxfgFkkvIieWdj_17yKitwBkBNcJBo/edit?usp=sharing) comparing different models
