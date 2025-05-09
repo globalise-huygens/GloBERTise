@@ -16,6 +16,9 @@ Four models were pre-trained. See my [presentation](https://docs.google.com/pres
 ## Acknowledgements
 The models were pre-trained on the Snellius HPC cluster, funded by Surf and developed within the GLOBALISE project, funded by NWO under project number 175.2019.003
 
+## Code 
+This code was repurposed from pre-training [MedRoBERTa.nl](https://github.com/cltl-students/verkijk_stella_rma_thesis_dutch_medical_language_model) 
+
 ## More info
 
 - [Models on Huggingface](https://huggingface.co/globalise) 
