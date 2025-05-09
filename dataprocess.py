@@ -12,7 +12,6 @@ import time
 import spacy
 import numpy as np
 
-#nlp = spacy.load('nl_core_news_lg')
 
 
 def process_file(path):

@@ -50,29 +50,6 @@ def trainTokenizer(paths, outfile):
     tokenizer.save_model(outfile)
     print("Saved vocab to disk.")
 
-def trainBertTokenizer(path, outfile):
-    """
-    Trains a wordpiece tokenizer
-    Saves a vocabulary
-    """
-    from tokenizers import BertWordPieceTokenizer
-
-    # initialize
-    tokenizer = BertWordPieceTokenizer(
-        clean_text=True,
-        handle_chinese_chars=False,
-        strip_accents=False,
-        lowercase=False
-    )
-    # and train
-    tokenizer.train(files=path, vocab_size=30_000, min_frequency=2,
-                    limit_alphabet=1000, wordpieces_prefix='##',
-                    special_tokens=[
-                        '[PAD', '[UNK]', '[CLS]', '[SEP]', '[MASK]'])
-
-
-    tokenizer.save_model(outfile)
-    print("Saved vocab to disk.")
 def setConfig():
     """
     Set model configurations
