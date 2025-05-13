@@ -20,7 +20,7 @@ The models were pre-trained on the Snellius HPC cluster, funded by Surf and deve
 This code was repurposed from pre-training [MedRoBERTa.nl](https://github.com/cltl-students/verkijk_stella_rma_thesis_dutch_medical_language_model) 
 
 ## Evaluation
-To evaluate the model on binary event detection, see [my other repo](https://github.com/globalise-huygens/nlp-binary-event-detection-models)
+To evaluate the model on binary event detection, see [my other repo](https://github.com/globalise-huygens/GloBERTise-eval)
 
 ## More info
 
