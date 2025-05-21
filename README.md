@@ -3,7 +3,7 @@
 ## Usage
 This is a Transformer-based encoder Language Model pre-trained on the masked language modelling objective. It is a RoBERTa architecture. 
 The model was pre-trained from scratch on Early Modern Dutch from the Dutch East India Company Archives, digitized with a Handwritten Text Recognition Module. There was no other data involved in pre-training.
-The model can be used to further develop NLP technology to be used in software that supports research into the archive. In other words, the model can be fine-tuned for any NLP task, but it is built to be fine-tuned on tasks in the domain of Early Modern VOC Dutch.
+The model can be used to further develop NLP technology to be used in software that supports research into the archive. In other words, the model can be fine-tuned for any NLP task, but it is built to be fine-tuned on tasks in the domain of Early Modern VOC Dutch. Download our model [here](https://huggingface.co/globalise/GloBERTise).
 
 ## Data
 The data used for pre-training is publicly available on [Dataverse](https://datasets.iisg.amsterdam/dataset.xhtml?persistentId=hdl:10622/LVXSBW).
@@ -28,7 +28,7 @@ For all four models, these were some of the most important parameter settings (s
 
 
 
-All parameter settings can be found per model on our [Huggingface]((https://huggingface.co/globalise) (in files).
+All parameter settings can be found per model on our [Huggingface](https://huggingface.co/globalise) (in files).
 
 
 ## Acknowledgements
