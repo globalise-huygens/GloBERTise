@@ -44,3 +44,19 @@ To evaluate the model on binary event detection, see [my other repo](https://git
 
 - [Models on Huggingface](https://huggingface.co/globalise) 
 - [Presentation](https://docs.google.com/presentation/d/1gkg5hChWAMXA6mxfgFkkvIieWdj_17yKitwBkBNcJBo/edit?usp=sharing) comparing different models
+
+
+## Publication
+
+This model is presented and evaluated in "Language Models Lack Temporal Generalization and Bigger is Not Better" by Verkijk, Vossen & Sommerauer (2025) in Findings of the Association of Computational Linguistics, and is available here: https://aclanthology.org/2025.findings-acl.1060.pdf 
+
+BibTeX:
+
+@inproceedings{verkijk2025language,
+  title={Language models lack temporal generalization and bigger is not better},
+  author={Verkijk, Stella and Vossen, Piek and Sommerauer, Pia},
+  booktitle={Findings of the Association for Computational Linguistics: ACL 2025},
+  pages={20629--20637},
+  year={2025}
+}
+
